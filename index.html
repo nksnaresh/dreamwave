@@ -7,7 +7,7 @@
 <meta name="description" content="Find out if you snore with just your iPhone on the nightstand. Snore recording, sleep score and Smart Alarm. No Apple Watch needed; audio stays on device.">
 <link rel="canonical" href="https://dreamwave.mantravali.com/">
 <meta name="apple-itunes-app" content="app-id=6762412660">
-<meta name="theme-color" content="#18143F">
+<meta name="theme-color" content="#1E1046">
 <meta name="author" content="Naresh Singh">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318143F'/%3E%3Cpath d='M20 6a10 10 0 1 0 6 18A8.5 8.5 0 0 1 20 6z' fill='%23BEA0FF'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="Find out if you snore with just your iPhone on the nightstand. No Apple Watch needed, and audio stays on your iPhone.">
 <meta name="twitter:image" content="https://dreamwave.mantravali.com/images/og.jpg">
 <meta name="twitter:image:alt" content="DreamWave app home screen next to the text: Sleep Tracker and Snore Recorder, no Apple Watch needed">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -108,10 +108,10 @@
 
   <section class="hero" aria-labelledby="hero-title">
     <video class="hero-video" id="promo-video" autoplay muted loop playsinline preload="auto"
-           poster="images/promo-wide-poster.jpg"
+           poster="images/promo-wide-poster.jpg?v=2"
            aria-label="DreamWave promo. Start tracking with your iPhone on the nightstand, play back your snoring, see your sleep score, set a Smart Alarm and play soothing sounds.">
-      <source src="video/dreamwave-promo.mp4" type="video/mp4" media="(max-width: 819px)">
-      <source src="video/dreamwave-promo-wide.mp4" type="video/mp4">
+      <source src="video/dreamwave-promo.mp4?v=2" type="video/mp4" media="(max-width: 819px)">
+      <source src="video/dreamwave-promo-wide.mp4?v=2" type="video/mp4">
     </video>
     <div class="hero-copy">
       <p class="eyebrow">Sleep tracker &amp; snore recorder for iPhone</p>
@@ -131,7 +131,7 @@
         var video = document.getElementById('promo-video');
         var toggle = document.getElementById('promo-toggle');
         function sync() { toggle.textContent = video.paused ? 'Play video' : 'Pause video'; }
-        if (window.matchMedia('(max-width: 819px)').matches) { video.poster = 'images/promo-poster.jpg'; }
+        if (window.matchMedia('(max-width: 819px)').matches) { video.poster = 'images/promo-poster.jpg?v=2'; }
         toggle.addEventListener('click', function () {
           if (video.paused) { video.play(); } else { video.pause(); }
         });
