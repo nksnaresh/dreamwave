@@ -117,11 +117,31 @@
           <span class="note">Free to try &middot; iPhone, iOS 17 or later</span>
         </div>
       </div>
-      <picture>
-        <source srcset="images/home.webp" type="image/webp">
-        <img class="shot" src="images/home.jpg" width="600" height="1298" fetchpriority="high"
-             alt="DreamWave home screen showing last night's sleep score of 89, asleep at 11:08 PM, awake at 6:35 AM, snore events and the Smart Alarm set for 7:00 AM with a 30-minute window">
-      </picture>
+      <figure class="hero-video">
+        <video class="shot" id="promo-video" autoplay muted loop playsinline preload="auto"
+               poster="images/promo-poster.jpg" width="600" height="1304"
+               aria-label="DreamWave promo. Start tracking with your iPhone on the nightstand, play back your snoring, see your sleep score, set a Smart Alarm and play soothing sounds.">
+          <source src="video/dreamwave-promo.mp4" type="video/mp4">
+        </video>
+        <figcaption>
+          <button type="button" class="video-toggle" id="promo-toggle">Pause video</button>
+          <span>Screens show demo data</span>
+        </figcaption>
+      </figure>
+      <script>
+        (function () {
+          var video = document.getElementById('promo-video');
+          var toggle = document.getElementById('promo-toggle');
+          function sync() { toggle.textContent = video.paused ? 'Play video' : 'Pause video'; }
+          toggle.addEventListener('click', function () {
+            if (video.paused) { video.play(); } else { video.pause(); }
+          });
+          video.addEventListener('play', sync);
+          video.addEventListener('pause', sync);
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { video.pause(); }
+          sync();
+        })();
+      </script>
     </div>
   </section>
 

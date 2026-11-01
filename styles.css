@@ -142,6 +142,19 @@ p { margin: 0 0 16px; }
   border: 1px solid var(--card-border);
 }
 .hero .shot { max-width: 320px; }
+video.shot { display: block; height: auto; background: var(--bg-top); }
+/* Keeps the captions at the bottom of the video on screen in short windows. */
+.hero video.shot { width: auto; max-height: max(78vh, 480px); }
+.hero-video { margin: 0; }
+.hero-video figcaption {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 14px;
+  margin-top: 12px; color: var(--text-muted); font-size: 0.85rem;
+}
+.video-toggle {
+  background: none; border: 1px solid var(--card-border); border-radius: 999px;
+  color: var(--text); font: inherit; padding: 4px 12px; cursor: pointer;
+}
+.video-toggle:hover { border-color: var(--accent); }
 
 /* Sections */
 section { padding: 48px 0; }
