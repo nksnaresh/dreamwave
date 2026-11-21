@@ -9,7 +9,9 @@
 <meta name="apple-itunes-app" content="app-id=6762412660">
 <meta name="theme-color" content="#1E1046">
 <meta name="author" content="Naresh Singh">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318143F'/%3E%3Cpath d='M20 6a10 10 0 1 0 6 18A8.5 8.5 0 0 1 20 6z' fill='%23BEA0FF'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/images/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DreamWave">
 <meta property="og:title" content="DreamWave: Snore Recorder &amp; Sleep Tracker for iPhone">
@@ -29,12 +31,14 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "MobileApplication",
+  "@id": "https://dreamwave.mantravali.com/#app",
   "name": "DreamWave: Sleep Tracker",
-  "alternateName": "DreamWave",
+  "alternateName": ["DreamWave", "DreamWave app", "DreamWave Sleep Tracker", "DreamWave Snore Recorder"],
   "description": "Snore recorder, sleep score and Smart Alarm for iPhone. Works with your iPhone on the nightstand, no Apple Watch needed. Everything is processed on device.",
   "applicationCategory": "HealthApplication",
-  "operatingSystem": "iOS",
+  "operatingSystem": "iOS 17.0 or later",
+  "softwareVersion": "2.3.10",
   "url": "https://dreamwave.mantravali.com/",
   "installUrl": "https://apps.apple.com/app/id6762412660",
   "image": "https://dreamwave.mantravali.com/images/og.jpg",
@@ -44,7 +48,36 @@
     "https://dreamwave.mantravali.com/images/history.jpg"
   ],
   "author": { "@type": "Person", "name": "Naresh Singh" },
+  "publisher": { "@id": "https://mantravali.com/#org" },
+  "sameAs": ["https://apps.apple.com/app/id6762412660"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dreamwave.mantravali.com/#website",
+      "name": "DreamWave",
+      "alternateName": ["DreamWave Sleep Tracker", "DreamWave app"],
+      "url": "https://dreamwave.mantravali.com/",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://mantravali.com/#org" },
+      "about": { "@id": "https://dreamwave.mantravali.com/#app" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://mantravali.com/#org",
+      "name": "Mantravali",
+      "url": "https://mantravali.com/",
+      "logo": "https://dreamwave.mantravali.com/images/icon-192.png",
+      "founder": { "@type": "Person", "name": "Naresh Singh" },
+      "email": "support@mantravali.com",
+      "sameAs": ["https://apps.apple.com/us/developer/naresh-singh/id828308338"]
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -107,15 +140,15 @@
 <main id="main">
 
   <section class="hero" aria-labelledby="hero-title">
-    <video class="hero-video" id="promo-video" autoplay muted loop playsinline preload="auto"
+    <video class="hero-video" id="promo-video" autoplay muted loop playsinline preload="metadata"
            poster="images/promo-wide-poster.jpg?v=2"
            aria-label="DreamWave promo. Start tracking with your iPhone on the nightstand, play back your snoring, see your sleep score, set a Smart Alarm and play soothing sounds.">
       <source src="video/dreamwave-promo.mp4?v=2" type="video/mp4" media="(max-width: 819px)">
       <source src="video/dreamwave-promo-wide.mp4?v=2" type="video/mp4">
     </video>
     <div class="hero-copy">
-      <p class="eyebrow">Sleep tracker &amp; snore recorder for iPhone</p>
-      <h1 id="hero-title">Find out if you snore, with just your iPhone on the nightstand</h1>
+      <p class="eyebrow">DreamWave &middot; sleep tracker &amp; snore recorder for iPhone</p>
+      <h1 id="hero-title">DreamWave: find out if you snore, with just your iPhone on the nightstand</h1>
       <p class="lede">DreamWave records your snoring, scores your night and wakes you gently with a Smart Alarm. No Apple Watch needed, and your audio never leaves your phone.</p>
       <div class="hero-cta">
         <a class="btn" href="https://apps.apple.com/app/apple-store/id6762412660?pt=2247884&amp;ct=website&amp;mt=8">Download on the App Store</a>
