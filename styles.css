@@ -272,3 +272,6 @@ section { padding: 48px 0; }
   .btn-small { padding: 8px 14px; font-size: 0.9rem; }
   .cta-box, .feature { padding: 20px; }
 }
+
+/* View counter image (see privacy.html, "This website"). */
+.px { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
