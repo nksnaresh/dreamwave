@@ -278,3 +278,4 @@ section { padding: 48px 0; }
 
 .offer-line { margin-top: 12px; font-size: 15px; }
 .offer-line a { color: inherit; text-decoration: underline; }
+.offer-line s { opacity: 0.65; font-weight: 400; }
