@@ -428,10 +428,20 @@
 </footer>
 <img class="px" src="https://mantravali.com/dw/px?p=home" width="1" height="1" alt="">
 <script>
-// "First 100: Lifetime 50% off". The lines ship hidden and appear only while mantravali.com says codes are left.
+// DreamWave "first 100: Lifetime 50% off". Shown only while /dw/offer says it is active (codes left and before the
+// end date). The countdown is to the real end date; "Only N left" appears only when 25 or fewer are really left.
 fetch("https://mantravali.com/dw/offer").then(function (r) { return r.ok ? r.json() : null; }).then(function (o) {
-  if (!o || !(o.left > 0)) return;
-  document.querySelectorAll("[data-offer-left]").forEach(function (el) { el.textContent = o.left + " of 100 left."; });
+  if (!o || !o.active) return;
+  var end = Date.parse(o.ends_at);
+  function tick() {
+    var ms = end - Date.now();
+    if (ms <= 0) { document.querySelectorAll("[data-offer]").forEach(function (el) { el.hidden = true; }); return; }
+    var d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
+    var t = (d > 0 ? d + "d " : "") + h + "h " + m + "m";
+    var stock = o.left <= 25 ? " Only " + o.left + " left." : " Limited to the first 100.";
+    document.querySelectorAll("[data-offer-left]").forEach(function (el) { el.textContent = "Sale ends in " + t + "." + stock; });
+  }
+  tick(); setInterval(tick, 30000);
   document.querySelectorAll("[data-offer]").forEach(function (el) { el.hidden = false; });
   document.querySelectorAll("[data-offer-href]").forEach(function (el) { el.href = el.getAttribute("data-offer-href"); });
 }).catch(function () {});
